@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include CONTRIBUTING.md
+include WINDOWS11_GUIDE.md
+include requirements.txt
+recursive-include genetic_solver *.py
+recursive-include tests *.py
+recursive-include examples *.py
+recursive-include docs *.md

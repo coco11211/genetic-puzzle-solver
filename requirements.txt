@@ -1,0 +1,36 @@
+# Core Dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+plotly>=5.14.0
+seaborn>=0.12.0
+
+# Dashboard
+dash>=2.9.0
+dash-bootstrap-components>=1.4.0
+
+# Performance and Parallelization
+joblib>=1.2.0
+numba>=0.57.0
+
+# Data Handling
+pandas>=2.0.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.0.0
+pytest-benchmark>=4.0.0
+
+# Documentation
+sphinx>=6.0.0
+sphinx-rtd-theme>=1.2.0
+
+# Type Checking and Code Quality
+mypy>=1.2.0
+black>=23.3.0
+flake8>=6.0.0
+
+# Windows Compatibility
+colorama>=0.4.6
